@@ -1,13 +1,16 @@
 # Mauricio Conigliaro
 
-IT Consultant, Software Engineer, and Full-stack Developer from Asunción, Paraguay.
+Full Stack Engineer at BuildVision AI, from Asunción, Paraguay.
 
-I build web and mobile applications, automate processes, and work with software testing and AI-assisted development.
+I build web and mobile applications, data pipelines, and process automations, with a strong focus on software quality, testing, and AI-assisted development.
 
 ## Experience
 
+- **BuildVision AI** — Full Stack Engineer  
+  November 2026 – Present
+
 - **EY** — IT Consultant Staff  
-  September 2025 – Present
+  September 2025 – November 2026
 
 - **Freelancers del Paraguay S.A.** — Full-stack Developer  
   June 2025 – September 2025
@@ -23,7 +26,7 @@ I build web and mobile applications, automate processes, and work with software 
 
 ## Skills
 
-PHP, Java, JavaScript, TypeScript, React.js, QA testing, Postman automation, process automation, AI-assisted development, Claude Code, and Codex.
+Python, PHP, Java, JavaScript, TypeScript, React.js, SQL, Convex, Railway, Microsoft Azure, ETL pipelines, QA automation (Postman, Selenium, Playwright, Maestro, Artillery), process automation, AI-assisted development, Claude Code, and Codex.
 
 ## Education
 
